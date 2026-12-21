@@ -6,6 +6,7 @@ App Store 제출에 쓰는 페이지예요. GitHub Pages로 공개돼요.
 |---|---|---|
 | 새벽 육아 기록(임시 이름) | `babylog/privacy/` | `babylog/support/` |
 | 말씀 책장 | `reading-plan/privacy/` | `reading-plan/support/` |
+| 시급노트 | `alba-pay/privacy/` | `alba-pay/support/` |
 
 ## 앱 이름·문구 바꾸기
 
@@ -13,4 +14,4 @@ App Store 제출에 쓰는 페이지예요. GitHub Pages로 공개돼요.
 2. `python3 build.py` 를 돌리면 HTML이 모두 새로 만들어져요.
 3. 커밋하고 올리면 몇 분 뒤 페이지가 바뀌어요.
 
-주소 조각(`babylog`, `reading-plan`)은 바꾸지 마세요. 스토어와 앱에 넣은 링크가 깨져요.
+주소 조각(`babylog`, `reading-plan`, `alba-pay`)은 바꾸지 마세요. 스토어와 앱에 넣은 링크가 깨져요.
