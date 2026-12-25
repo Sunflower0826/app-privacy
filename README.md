@@ -4,7 +4,7 @@ App Store 제출에 쓰는 페이지예요. GitHub Pages로 공개돼요.
 
 | 앱 | 개인정보 처리방침 | 지원·문의 |
 |---|---|---|
-| 새벽 육아 기록(임시 이름) | `babylog/privacy/` | `babylog/support/` |
+| 새벽 육아 기록 | `babylog/privacy/` | `babylog/support/` |
 | 말씀 책장 | `reading-plan/privacy/` | `reading-plan/support/` |
 | 시급노트 | `alba-pay/privacy/` | `alba-pay/support/` |
 | 한 줄 서랍 | `quote-drawer/privacy/` | `quote-drawer/support/` |
